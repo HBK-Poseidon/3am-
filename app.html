@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Norland Investment App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Major+Mono+Display&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <section class="login-panel" id="appLogin">
+        <p class="eyebrow">Investor Portal</p>
+        <h1>Access your dashboard</h1>
+        <form id="appLoginForm">
+          <label>
+            <span>Reg Number</span>
+            <input type="text" id="appReg" required autocomplete="username" placeholder="NR-001" />
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" id="appPass" required autocomplete="current-password" />
+          </label>
+          <button type="submit">Log in</button>
+          <p class="notification" id="appNotification"></p>
+        </form>
+      </section>
+
+      <section class="trade-card hidden" id="appDashboard">
+        <header class="trade-header">
+          <div>
+            <p class="eyebrow">Investor Dashboard</p>
+            <p class="name" id="appProfile"></p>
+          </div>
+          <div class="profile-stats">
+            <p class="sub">Balance</p>
+            <p class="balance" id="appBalance"></p>
+            <span class="bonus" id="appBonus"></span>
+            <button class="ghost" id="appLogout">Log out</button>
+          </div>
+        </header>
+
+        <section class="trade-graph">
+          <p class="trade-label">FX · NAIRA / 3XCOIN-Index</p>
+          <p class="trade-value" id="appTrade"></p>
+          <svg viewBox="0 0 620 220" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="appGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#00ffb3" stop-opacity="0.8" />
+                <stop offset="100%" stop-color="#00ffd5" stop-opacity="0.5" />
+              </linearGradient>
+            </defs>
+            <path d="M0 150 C120 140 210 110 320 130 C430 150 510 100 620 90" stroke="url(#appGlow)" />
+          </svg>
+        </section>
+
+        <footer class="trade-footer">
+          <div class="equity">
+            <p class="label">Equity</p>
+            <p class="value" id="appEquity"></p>
+            <p class="muted">Deposit required</p>
+          </div>
+          <div class="withdrawal">
+            <p class="label">Withdrawal account</p>
+            <p class="value" id="appWithdrawal"></p>
+          </div>
+          <div class="address">Suite Building No. A203 · Aguyi Ironsi Street · Abuja, Nigeria</div>
+        </footer>
+
+        <section class="quick-actions">
+          <h3>Quick actions</h3>
+          <div class="action-grid">
+            <button data-action="withdrawal" data-icon="💸">Withdrawal</button>
+            <button data-action="profile" data-icon="📞">Profile Manager</button>
+            <button data-action="reward" data-icon="🎁">Available Reward</button>
+          </div>
+          <div class="action-message" id="appActionMessage"></div>
+        </section>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

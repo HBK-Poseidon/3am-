@@ -1,0 +1,133 @@
+:root {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background: #03070b;
+  color: #e0fff9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0f1b2c, #03070b 70%);
+}
+
+.app-shell {
+  width: min(900px, 94vw);
+  margin: 20px auto;
+  padding: 24px;
+  display: grid;
+  gap: 24px;
+}
+
+.login-panel,
+.trade-card {
+  background: rgba(3, 10, 16, 0.95);
+  border: 1px solid rgba(0, 255, 179, 0.25);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(0, 255, 179, 0.08);
+}
+
+.login-panel h1 {
+  margin: 8px 0 16px;
+  font-size: 32px;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.login-form input {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  color: inherit;
+}
+
+.login-form button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #00ffb3, #00c3ff);
+  color: #021010;
+  cursor: pointer;
+}
+
+.notification {
+  height: 24px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #b3ffe4;
+  opacity: 0.9;
+}
+
+.hidden {
+  display: none;
+}
+
+/* reuse trade-card style from dashboard.css */
+.trade-card {
+  border-radius: 28px;
+}
+
+.quick-actions {
+  margin-top: 32px;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 255, 179, 0.15);
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.quick-actions h3 {
+  margin: 0 0 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: rgba(0, 255, 179, 0.6);
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.action-grid button {
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0, 255, 179, 0.1);
+  color: #00f6b1;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.action-grid button:hover {
+  background: rgba(0, 255, 179, 0.25);
+}
+
+.action-message {
+  margin-top: 16px;
+  min-height: 24px;
+  font-size: 15px;
+  color: #b8ffe2;
+  letter-spacing: 0.5px;
+}
